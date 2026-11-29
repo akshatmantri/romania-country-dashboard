@@ -1,0 +1,7 @@
+# Always white, matching the static page, even for visitors in dark mode.
+[theme]
+base = "light"
+backgroundColor = "#ffffff"
+
+[browser]
+gatherUsageStats = false
