@@ -1,2 +1,3 @@
 run_utc,run_local,status,cpi,policy_rate,usdron,reer,gdp_growth,yield_spread
 2026-11-29T12:21:06+00:00,2026-11-29 06:21 CST,ok,"ok (141 rows, latest 2026-09-01)","ok (3127 rows, latest 2026-11-24)","ok (2989 rows, latest 2026-11-27)","ok (139 rows, latest 2026-07-01)","ok (47 rows, latest 2026-07-01)","ok (142 rows, latest 2026-10-01)"
+2026-11-29T17:48:29+00:00,2026-11-29 11:48 CST,ok,"ok (141 rows, latest 2026-09-01)","ok (3127 rows, latest 2026-11-24)","ok (2989 rows, latest 2026-11-27)","ok (139 rows, latest 2026-07-01)","ok (47 rows, latest 2026-07-01)","ok (142 rows, latest 2026-10-01)"
