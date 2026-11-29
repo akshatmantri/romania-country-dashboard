@@ -1,0 +1,2 @@
+# Only needed for the Streamlit app. fetch.py, build.py and verify.py use the standard library.
+streamlit>=1.30
