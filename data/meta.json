@@ -13,7 +13,7 @@
     "latest_date": "2026-09-01",
     "latest_value": 6.61,
     "rows": 141,
-    "last_fetched_utc": "2026-12-09T00:33:58+00:00"
+    "last_fetched_utc": "2026-12-10T04:55:31+00:00"
   },
   "policy_rate": {
     "title": "Policy rate",
@@ -33,7 +33,7 @@
     "latest_date": "2026-11-27",
     "latest_value": 6.5,
     "rows": 3130,
-    "last_fetched_utc": "2026-12-09T00:33:58+00:00"
+    "last_fetched_utc": "2026-12-10T04:55:31+00:00"
   },
   "usdron": {
     "title": "Exchange rate",
@@ -45,10 +45,10 @@
     "check_url": "https://curs.bnr.ro/nbrfxrates.xml",
     "transformation": "None; USD reference rate as published (divided by multiplier if any).",
     "file": "data/usdron.csv",
-    "latest_date": "2026-12-08",
-    "latest_value": 4.9281,
-    "rows": 2994,
-    "last_fetched_utc": "2026-12-09T00:33:58+00:00"
+    "latest_date": "2026-12-09",
+    "latest_value": 4.9235,
+    "rows": 2995,
+    "last_fetched_utc": "2026-12-10T04:55:31+00:00"
   },
   "reer": {
     "title": "Real effective exchange rate",
@@ -63,7 +63,7 @@
     "latest_date": "2026-07-01",
     "latest_value": 114.14,
     "rows": 139,
-    "last_fetched_utc": "2026-12-09T00:33:58+00:00"
+    "last_fetched_utc": "2026-12-10T04:55:31+00:00"
   },
   "gdp_growth": {
     "title": "Real GDP growth",
@@ -78,7 +78,7 @@
     "latest_date": "2026-07-01",
     "latest_value": 0.4,
     "rows": 47,
-    "last_fetched_utc": "2026-12-09T00:33:58+00:00",
+    "last_fetched_utc": "2026-12-10T04:55:31+00:00",
     "latest_period": "2026-Q3"
   },
   "yield_spread": {
@@ -94,12 +94,12 @@
     "latest_date": "2026-10-01",
     "latest_value": 158.0,
     "rows": 142,
-    "last_fetched_utc": "2026-12-09T00:33:58+00:00"
+    "last_fetched_utc": "2026-12-10T04:55:31+00:00"
   },
   "_run": {
-    "last_run_utc": "2026-12-09T00:33:58+00:00",
+    "last_run_utc": "2026-12-10T04:55:31+00:00",
     "last_run_ok": true,
     "last_run_failures": [],
-    "last_success_utc": "2026-12-09T00:33:58+00:00"
+    "last_success_utc": "2026-12-10T04:55:31+00:00"
   }
 }
