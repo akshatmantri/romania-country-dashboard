@@ -13,7 +13,11 @@
     "latest_date": "2026-09-01",
     "latest_value": 6.61,
     "rows": 141,
-    "last_fetched_utc": "2026-12-11T06:59:18+00:00"
+    "last_fetched_utc": "2026-12-11T06:59:18+00:00",
+    "last_error": {
+      "utc": "2026-12-12T06:57:29+00:00",
+      "message": "StopIteration: "
+    }
   },
   "policy_rate": {
     "title": "Policy rate",
@@ -33,7 +37,7 @@
     "latest_date": "2026-12-08",
     "latest_value": 6.5,
     "rows": 3135,
-    "last_fetched_utc": "2026-12-11T06:59:18+00:00"
+    "last_fetched_utc": "2026-12-12T06:57:29+00:00"
   },
   "usdron": {
     "title": "Exchange rate",
@@ -45,10 +49,10 @@
     "check_url": "https://curs.bnr.ro/nbrfxrates.xml",
     "transformation": "None; USD reference rate as published (divided by multiplier if any).",
     "file": "data/usdron.csv",
-    "latest_date": "2026-12-10",
-    "latest_value": 4.9206,
-    "rows": 2996,
-    "last_fetched_utc": "2026-12-11T06:59:18+00:00"
+    "latest_date": "2026-12-11",
+    "latest_value": 4.9396,
+    "rows": 2997,
+    "last_fetched_utc": "2026-12-12T06:57:29+00:00"
   },
   "reer": {
     "title": "Real effective exchange rate",
@@ -63,7 +67,7 @@
     "latest_date": "2026-07-01",
     "latest_value": 114.14,
     "rows": 139,
-    "last_fetched_utc": "2026-12-11T06:59:18+00:00"
+    "last_fetched_utc": "2026-12-12T06:57:29+00:00"
   },
   "gdp_growth": {
     "title": "Real GDP growth",
@@ -78,7 +82,7 @@
     "latest_date": "2026-07-01",
     "latest_value": 0.4,
     "rows": 47,
-    "last_fetched_utc": "2026-12-11T06:59:18+00:00",
+    "last_fetched_utc": "2026-12-12T06:57:29+00:00",
     "latest_period": "2026-Q3"
   },
   "yield_spread": {
@@ -91,15 +95,17 @@
     "check_url": "https://ec.europa.eu/eurostat/databrowser/view/irt_lt_mcby_m/default/table  |  https://ec.europa.eu/eurostat/databrowser/view/irt_lt_gby10_m/default/table",
     "transformation": "(RO 10y convergence-criterion yield - US 10y government bond yield) x 100. Only months present in both series.",
     "file": "data/yield_spread.csv",
-    "latest_date": "2026-10-01",
-    "latest_value": 158.0,
-    "rows": 142,
-    "last_fetched_utc": "2026-12-11T06:59:18+00:00"
+    "latest_date": "2026-11-01",
+    "latest_value": 138.0,
+    "rows": 143,
+    "last_fetched_utc": "2026-12-12T06:57:29+00:00"
   },
   "_run": {
-    "last_run_utc": "2026-12-11T06:59:18+00:00",
-    "last_run_ok": true,
-    "last_run_failures": [],
+    "last_run_utc": "2026-12-12T06:57:29+00:00",
+    "last_run_ok": false,
+    "last_run_failures": [
+      "cpi"
+    ],
     "last_success_utc": "2026-12-11T06:59:18+00:00"
   }
 }
