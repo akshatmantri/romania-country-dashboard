@@ -13,7 +13,7 @@
     "latest_date": "2026-10-01",
     "latest_value": 6.94,
     "rows": 142,
-    "last_fetched_utc": "2026-12-15T11:13:25+00:00"
+    "last_fetched_utc": "2026-12-16T06:54:55+00:00"
   },
   "policy_rate": {
     "title": "Policy rate",
@@ -33,7 +33,7 @@
     "latest_date": "2026-12-10",
     "latest_value": 6.5,
     "rows": 3138,
-    "last_fetched_utc": "2026-12-15T11:13:25+00:00"
+    "last_fetched_utc": "2026-12-16T06:54:55+00:00"
   },
   "usdron": {
     "title": "Exchange rate",
@@ -48,7 +48,7 @@
     "latest_date": "2026-12-15",
     "latest_value": 4.9751,
     "rows": 2999,
-    "last_fetched_utc": "2026-12-15T11:13:25+00:00"
+    "last_fetched_utc": "2026-12-16T06:54:55+00:00"
   },
   "reer": {
     "title": "Real effective exchange rate",
@@ -63,7 +63,7 @@
     "latest_date": "2026-07-01",
     "latest_value": 114.14,
     "rows": 139,
-    "last_fetched_utc": "2026-12-15T11:13:25+00:00"
+    "last_fetched_utc": "2026-12-16T06:54:55+00:00"
   },
   "gdp_growth": {
     "title": "Real GDP growth",
@@ -78,7 +78,7 @@
     "latest_date": "2026-07-01",
     "latest_value": 0.4,
     "rows": 47,
-    "last_fetched_utc": "2026-12-15T11:13:25+00:00",
+    "last_fetched_utc": "2026-12-16T06:54:55+00:00",
     "latest_period": "2026-Q3"
   },
   "yield_spread": {
@@ -94,12 +94,12 @@
     "latest_date": "2026-11-01",
     "latest_value": 138.0,
     "rows": 143,
-    "last_fetched_utc": "2026-12-15T11:13:25+00:00"
+    "last_fetched_utc": "2026-12-16T06:54:55+00:00"
   },
   "_run": {
-    "last_run_utc": "2026-12-15T11:13:25+00:00",
+    "last_run_utc": "2026-12-16T06:54:55+00:00",
     "last_run_ok": true,
     "last_run_failures": [],
-    "last_success_utc": "2026-12-15T11:13:25+00:00"
+    "last_success_utc": "2026-12-16T06:54:55+00:00"
   }
 }
