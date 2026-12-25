@@ -13,7 +13,7 @@
     "latest_date": "2026-10-01",
     "latest_value": 6.94,
     "rows": 142,
-    "last_fetched_utc": "2026-12-24T19:48:34+00:00"
+    "last_fetched_utc": "2026-12-25T19:35:45+00:00"
   },
   "policy_rate": {
     "title": "Policy rate",
@@ -35,7 +35,7 @@
     "rows": 3141,
     "last_fetched_utc": "2026-12-22T20:14:46+00:00",
     "last_error": {
-      "utc": "2026-12-24T19:48:34+00:00",
+      "utc": "2026-12-25T19:35:45+00:00",
       "message": "HTTPError: HTTP Error 503: Service Unavailable"
     }
   },
@@ -52,7 +52,7 @@
     "latest_date": "2026-12-24",
     "latest_value": 5.0061,
     "rows": 3006,
-    "last_fetched_utc": "2026-12-24T19:48:34+00:00"
+    "last_fetched_utc": "2026-12-25T19:35:45+00:00"
   },
   "reer": {
     "title": "Real effective exchange rate",
@@ -67,7 +67,7 @@
     "latest_date": "2026-07-01",
     "latest_value": 114.14,
     "rows": 139,
-    "last_fetched_utc": "2026-12-24T19:48:34+00:00"
+    "last_fetched_utc": "2026-12-25T19:35:45+00:00"
   },
   "gdp_growth": {
     "title": "Real GDP growth",
@@ -82,12 +82,8 @@
     "latest_date": "2026-07-01",
     "latest_value": 0.4,
     "rows": 47,
-    "last_fetched_utc": "2026-12-23T19:47:39+00:00",
-    "latest_period": "2026-Q3",
-    "last_error": {
-      "utc": "2026-12-24T19:48:34+00:00",
-      "message": "HTTPError: HTTP Error 500: Internal Server Error"
-    }
+    "last_fetched_utc": "2026-12-25T19:35:45+00:00",
+    "latest_period": "2026-Q3"
   },
   "yield_spread": {
     "title": "10-year yield spread vs. US",
@@ -102,14 +98,13 @@
     "latest_date": "2026-11-01",
     "latest_value": 138.0,
     "rows": 143,
-    "last_fetched_utc": "2026-12-24T19:48:34+00:00"
+    "last_fetched_utc": "2026-12-25T19:35:45+00:00"
   },
   "_run": {
-    "last_run_utc": "2026-12-24T19:48:34+00:00",
+    "last_run_utc": "2026-12-25T19:35:45+00:00",
     "last_run_ok": false,
     "last_run_failures": [
-      "policy_rate",
-      "gdp_growth"
+      "policy_rate"
     ],
     "last_success_utc": "2026-12-22T20:14:46+00:00"
   }
