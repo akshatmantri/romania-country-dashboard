@@ -13,7 +13,11 @@
     "latest_date": "2026-10-01",
     "latest_value": 6.94,
     "rows": 142,
-    "last_fetched_utc": "2026-12-31T20:47:44+00:00"
+    "last_fetched_utc": "2026-12-31T20:47:44+00:00",
+    "last_error": {
+      "utc": "2027-01-01T21:11:05+00:00",
+      "message": "TimeoutError: timed out"
+    }
   },
   "policy_rate": {
     "title": "Policy rate",
@@ -35,7 +39,7 @@
     "rows": 3141,
     "last_fetched_utc": "2026-12-22T20:14:46+00:00",
     "last_error": {
-      "utc": "2026-12-31T20:47:44+00:00",
+      "utc": "2027-01-01T21:11:05+00:00",
       "message": "HTTPError: HTTP Error 503: Service Unavailable"
     }
   },
@@ -52,7 +56,11 @@
     "latest_date": "2026-12-31",
     "latest_value": 5.0495,
     "rows": 3010,
-    "last_fetched_utc": "2026-12-31T20:47:44+00:00"
+    "last_fetched_utc": "2026-12-31T20:47:44+00:00",
+    "last_error": {
+      "utc": "2027-01-01T21:11:05+00:00",
+      "message": "HTTPError: HTTP Error 502: Bad Gateway"
+    }
   },
   "reer": {
     "title": "Real effective exchange rate",
@@ -67,7 +75,7 @@
     "latest_date": "2026-07-01",
     "latest_value": 114.14,
     "rows": 139,
-    "last_fetched_utc": "2026-12-31T20:47:44+00:00"
+    "last_fetched_utc": "2027-01-01T21:11:05+00:00"
   },
   "gdp_growth": {
     "title": "Real GDP growth",
@@ -82,7 +90,7 @@
     "latest_date": "2026-07-01",
     "latest_value": 0.4,
     "rows": 47,
-    "last_fetched_utc": "2026-12-31T20:47:44+00:00",
+    "last_fetched_utc": "2027-01-01T21:11:05+00:00",
     "latest_period": "2026-Q3"
   },
   "yield_spread": {
@@ -98,13 +106,15 @@
     "latest_date": "2026-11-01",
     "latest_value": 138.0,
     "rows": 143,
-    "last_fetched_utc": "2026-12-31T20:47:44+00:00"
+    "last_fetched_utc": "2027-01-01T21:11:05+00:00"
   },
   "_run": {
-    "last_run_utc": "2026-12-31T20:47:44+00:00",
+    "last_run_utc": "2027-01-01T21:11:05+00:00",
     "last_run_ok": false,
     "last_run_failures": [
-      "policy_rate"
+      "cpi",
+      "policy_rate",
+      "usdron"
     ],
     "last_success_utc": "2026-12-22T20:14:46+00:00"
   }
